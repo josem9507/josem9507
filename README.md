@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Jose Munoz — Quality engineering × AI-assisted development" width="100%">
+  <img src="assets/header.svg" alt="Jose Munoz — Customer Solutions Lead · Quality & AI tooling" width="100%">
 </p>
 
 ### 👋 Hola, soy Jose
 
-Trabajo en **calidad de software** y me apasiona usar **IA** para construir mejor y más rápido: agentes, flujos con varios modelos y herramientas que hacen el trabajo diario más confiable.
+Lidero **soluciones para clientes**: implementaciones, salidas a producción y soporte de software B2B. Vengo del mundo del **QA**, y eso se nota: antes de confiar en algo, lo verifico. Ahora construyo **herramientas con IA** que llevan esa misma idea al trabajo con agentes.
 
-*I work in software quality and love using AI to build better and faster: agents, multi-model workflows and tools that make everyday engineering more reliable.*
+*I lead customer solutions (implementations, go-lives and support for B2B software). I come from QA, so I verify before I trust, and now I build AI tools that bring that mindset to agent-driven work.*
 
 ---
 

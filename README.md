@@ -1,17 +1,18 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Jose Munoz — Customer Solutions Lead · Quality & AI tooling" width="100%">
+  <img src="assets/header.svg" alt="Jose Munoz — Delivery Solutions Lead · Quality & AI tooling" width="100%">
 </p>
 
 ### 👋 Hola, soy Jose
 
-Lidero **soluciones para clientes**: implementaciones, salidas a producción y soporte de software B2B. Vengo del mundo del **QA**, y eso se nota: antes de confiar en algo, lo verifico. Ahora construyo **herramientas con IA** que llevan esa misma idea al trabajo con agentes.
+Lidero el **delivery de soluciones** para clientes: implementaciones, salidas a producción y soporte de software B2B. Vengo del mundo del **QA**, y eso se nota: antes de confiar en algo, lo verifico. Ahora construyo **herramientas con IA** que llevan esa misma idea al trabajo con agentes.
 
-*I lead customer solutions (implementations, go-lives and support for B2B software). I come from QA, so I verify before I trust, and now I build AI tools that bring that mindset to agent-driven work.*
+*I lead solution delivery for customers (implementations, go-lives and support for B2B software). I come from QA, so I verify before I trust, and now I build AI tools that bring that mindset to agent-driven work.*
 
 ---
 
-### 🚀 Proyecto destacado
+### 🚀 Proyectos
 
+<!-- Add one <tr> per new project, newest first. -->
 <table>
   <tr>
     <td width="50%" valign="top">

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Jose Munoz — Delivery Solutions Lead · Quality & AI tooling" width="100%">
+  <img src="assets/header.svg" alt="Jose Munoz — Delivery Engineering Lead · Quality & AI" width="100%">
 </p>
 
 ### 👋 Hola, soy Jose

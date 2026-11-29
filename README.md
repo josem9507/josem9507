@@ -59,7 +59,8 @@ Lidero el **delivery de soluciones** para clientes: implementaciones, salidas a 
 - 🔐 Construyendo herramientas de IA **seguras por defecto**: sin claves en el código y en modo solo lectura.
 - ✅ Llevando prácticas de **QA** al trabajo con agentes de IA: verificar antes de confiar.
 
-<!-- CONTACT: add your LinkedIn here, e.g.
+---
+
 ### 📫 Contacto
-<a href="https://www.linkedin.com/in/YOUR-PROFILE"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
--->
+
+<a href="https://www.linkedin.com/in/jose-dario-mu%C3%B1oz-realpe-78b25559/"><img src="https://img.shields.io/badge/LinkedIn-Jose_Dario_Muñoz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
